@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe C Drive Cleanup"
+  short_description: "Scan and safely clean Windows C drive caches"
+  default_prompt: "Use $clean-c-drive to scan my Windows C drive and safely clean reclaimable caches."
